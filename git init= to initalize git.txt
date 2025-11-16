@@ -1,0 +1,7 @@
+git init=> to initalize git 
+
+git status track hamera kitnei files ha or kn kn se files ko git track kar rha ha 
+
+
+git add . > all files > GitHub 
+git add index.html git add filename1 filename2.ext filename3
